@@ -1,55 +1,91 @@
-body {
+body{
     font-family: Arial, sans-serif;
-    margin: 0;
-    background-color: rgb(243, 245, 187);
+    margin:0;
+    background:#f7dbe7;
 }
 
-header {
-    text-align: center;
-    padding: 30px;
-    background-color: #33334f;
-    color:  rgb(243, 245, 187);
+/* Header */
+header{
+    text-align:center;
+    padding:40px;
+    background:#ff8fa3;
+    color:white;
 }
 
-nav ul {
-    display: flex;
-    justify-content: center;
-    list-style: none;
-    background-color: #33334f;
-    margin: 0;
-    padding: 10px;
+/* Navigation */
+nav ul{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    background:#ffb3c6;
+    margin:0;
+    padding:12px;
 }
 
-nav ul li {
-    margin: 0 15px;
+nav ul li{
+    margin:0 15px;
 }
 
-nav ul li a {
-    color:  rgb(243, 245, 187);
-    text-decoration: none;
-}
 
+nav a{
+    color:#4a4a4a;
+    text-decoration:none;
+    font-weight:bold;
+}
 ul{
     list-style: none;
-    padding:0;
+    padding: 0;
+    margin:0;
 }
 
-section {
-    padding: 30px;
-    text-align: center;
+/* Sections */
+section{
+    padding:40px;
+    text-align:center;
 }
 
-.project-card {
-    background: rgb(238, 241, 174);
-    padding: 20px;
-    margin: 20px auto;
-    width: 300px;
-    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+#skills{
+   background:white;
+    width:200px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 12px rgba(0,0,0,0.08); 
+}
+/* Project Card */
+.project-card{
+    background:white;
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 0 12px rgba(0,0,0,0.08);
 }
 
-footer {
-    text-align: center;
-    padding: 20px;
-    background-color: #33334f;
-    color: white;
+/* Form */
+form input, textarea{
+    width:260px;
+    padding:10px;
+    margin:6px;
+    border-radius:8px;
+    border:1px solid #ddd;
+}
+
+button{
+    padding:10px 25px;
+    background:#ff8fa3;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    background:#ffb3c6;
+    padding:20px;
+    color:#4a4a4a;
+    margin-top:40px;
 }
